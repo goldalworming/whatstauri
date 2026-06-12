@@ -1,0 +1,8 @@
+# Pin a Rust toolchain known to compile the Tauri 2 dependency tree.
+# The newest stable in this environment (1.96) hardened a coherence rule that
+# the `time` crate (a transitive dep of tauri-utils) trips on, while the locked
+# deps require rustc >= 1.88. 1.88.0 sits in the working window. Bump this once
+# the upstream `time`/`tauri-utils` versions catch up to newer rustc.
+[toolchain]
+channel = "1.88.0"
+components = ["clippy", "rustfmt"]

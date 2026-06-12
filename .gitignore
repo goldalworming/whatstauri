@@ -1,0 +1,23 @@
+# Node
+node_modules/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Generated source icon (regenerate with `pnpm tauri icon`)
+src-tauri/icons/source.png
+
+# Mobile icon sets (app targets Windows + macOS only)
+src-tauri/icons/android/
+src-tauri/icons/ios/
+
+# Local editor / tooling config
+.claude/
+
+# Original build prompt (not part of the published source)
+whatsapp-tauri-claude-code-prompt(1).md
+
+# OS
+.DS_Store
+Thumbs.db

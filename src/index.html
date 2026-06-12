@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp — Offline</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+        background: #111b21;
+        color: #e9edef;
+        text-align: center;
+        padding: 2rem;
+        box-sizing: border-box;
+      }
+      .card {
+        max-width: 28rem;
+      }
+      .logo {
+        width: 96px;
+        height: 96px;
+        margin: 0 auto 1.5rem;
+        display: block;
+      }
+      h1 {
+        font-size: 1.4rem;
+        font-weight: 600;
+        margin: 0 0 0.75rem;
+      }
+      p {
+        margin: 0 0 1.25rem;
+        color: #8696a0;
+        line-height: 1.5;
+      }
+      button {
+        background: #00a884;
+        color: #111b21;
+        border: 0;
+        border-radius: 1.5rem;
+        padding: 0.6rem 1.4rem;
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #06cf9c;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <svg class="logo" viewBox="0 0 24 24" fill="#00a884" aria-hidden="true">
+        <path
+          d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.85-3.12-.2-.32a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23Z"
+        />
+      </svg>
+      <h1>You're offline</h1>
+      <p>
+        WhatsApp Web couldn't be reached. Check your internet connection — the
+        app will reconnect automatically once you're back online.
+      </p>
+      <button onclick="location.replace('https://web.whatsapp.com')">
+        Try again
+      </button>
+    </div>
+  </body>
+</html>
